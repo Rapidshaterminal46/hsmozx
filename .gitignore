@@ -1,0 +1,11 @@
+build/
+.gradle/
+.kotlin/
+*.db
+*.db-wal
+*.db-shm
+state/
+.env
+
+# mkdocs build output
+/site/

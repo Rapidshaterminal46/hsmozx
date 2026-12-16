@@ -1,0 +1,111 @@
+{
+ "method": "private/get_account_summary",
+ "params": {
+  "currency": "USDC"
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+   "portfolio_margining_enabled": false,
+   "options_gamma": 205403.76615,
+   "currency": "USDC",
+   "total_pl": -0.572257,
+   "options_pl": -0.572257,
+   "options_theta": -0.92774,
+   "margin_balance": 99998.26547786,
+   "session_rpl": 0.00337,
+   "projected_initial_margin": 0.0,
+   "options_delta": 157.40801,
+   "projected_close_out_margin": 0.0,
+   "limits": {
+    "matching_engine": {
+     "block_rfq_maker": {
+      "rate": 10,
+      "burst": 20
+     },
+     "cancel_all": {
+      "rate": 5,
+      "burst": 20
+     },
+     "guaranteed_mass_quotes": {
+      "rate": 2,
+      "burst": 2
+     },
+     "maximum_mass_quotes": {
+      "rate": 10,
+      "burst": 10
+     },
+     "maximum_quotes": {
+      "rate": 500,
+      "burst": 500
+     },
+     "spot": {
+      "rate": 5,
+      "burst": 20
+     },
+     "trading": {
+      "total": {
+       "rate": 5,
+       "burst": 20
+      }
+     }
+    },
+    "limits_per_currency": false,
+    "non_matching_engine": {
+     "rate": 20,
+     "burst": 100
+    }
+   },
+   "options_vega": 0.14174,
+   "available_funds": 99998.26547786,
+   "cross_collateral_enabled": false,
+   "options_session_upl": -0.572257,
+   "options_vega_map": {
+    "trx_usdc": 0.14174
+   },
+   "futures_session_upl": 0.0,
+   "maintenance_margin": 0.0,
+   "initial_margin": 0.0,
+   "is_direct_access_allowed": false,
+   "balance": 99998.26210786,
+   "projected_delta_total": 0.0,
+   "available_withdrawal_funds": 99998.26210785,
+   "projected_maintenance_margin": 0.0,
+   "disable_kyc_verification": true,
+   "options_gamma_map": {
+    "trx_usdc": 205403.76615
+   },
+   "options_session_rpl": 0.0,
+   "margin_model": "segregated_sm",
+   "change_margin_model_api_limit": {
+    "timeframe": 86400000,
+    "rate": 10
+   },
+   "spot_reserve": 0.0,
+   "additional_reserve": 0.0,
+   "delta_total_map": {
+    "btc_usdc": 0.0,
+    "trx_usdc": 471.59493
+   },
+   "delta_total": 157.40801,
+   "equity": 99999.19322085,
+   "locked_balance": 0.0,
+   "options_theta_map": {
+    "trx_usdc": -0.92774
+   },
+   "available_spot_reserve": 99998.26210785,
+   "session_upl": -0.572257,
+   "fee_balance": 0.0,
+   "futures_session_rpl": 0.00337,
+   "futures_pl": 0.0,
+   "close_out_margin": 0.0,
+   "options_value": 0.927743
+  },
+  "usIn": 1790869296992728,
+  "usOut": 1790869296997516,
+  "usDiff": 4788,
+  "testnet": true
+ },
+ "recorded": "2026-10-01 Deribit testnet"
+}
